@@ -34,7 +34,7 @@ dependencies = [
 [project.optional-dependencies]
 dev = [
   "ruff>=0.6.0",
-  "pytest>=7.0.0",
+  "pytest>=9.0.3",
   "pytest-asyncio>=0.21.0",
   "pytest-cov>=4.0.0",
   "requests-mock>=1.12.1",
@@ -210,7 +210,7 @@ docstring-code-line-length = "dynamic"
 [dependency-groups]
 dev = [
   "ruff>=0.6.0",
-  "pytest>=7.0.0",
+  "pytest>=9.0.3",
   "pytest-asyncio>=0.21.0",
   "pytest-cov>=4.0.0",
   "bandit>=1.7.0",
